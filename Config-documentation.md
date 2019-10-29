@@ -3,7 +3,7 @@ Your cloudlfare account email address
 
 * **CloudflareApiKey**  
 Your cloudlfare account global API key  
-Tutorial - [how to find it](#how-to-find-your-cloudflare-api-key)
+Tutorial - [how to find it](Find-your-Cloudflare-API-key)
 
 * **CloudflareUnderAttackMode**  
 Enable Cloudflare's Under Attack Mode when massive attack is detected
