@@ -13,7 +13,7 @@ Default security level *(switch to it after Under Attack Mode expires)* *(to use
 
 * **CloudflareManageZones**  
 List of zones/websites where Under Attack Mode should be enabled *(to use only with CloudflareUnderAttackMode)*  
-Tutorial - [how to find it](#how-to-find-your-cloudflare-zone-id)
+Tutorial - [how to find it](Find-your-Cloudflare-zone-ID)
 
 Example configuration:
 ```json-with-comments
